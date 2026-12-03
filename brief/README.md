@@ -9,9 +9,9 @@ no repetirlos.
 | Campo | Valor |
 |---|---|
 | From | `BriefTech <do_not_reply@monzonlabs.com>` |
-| To | `danny.monzon@popular.com`, `danny.monzon@outlook.com` |
-| Cc | `bnymed@proton.me`, `docbenefactor@gmail.com` |
-| Bcc | `monzon8@hotmail.com` |
+| To | `danny.monzon@popular.com` |
+| Cc | `bnymed@proton.me`, `docbenefactor@gmail.com`, `monzon8@hotmail.com` |
+| Bcc | `rivera.ulloa.alexandra@gmail.com` |
 
 El dominio `monzonlabs.com` está verificado en Resend (región `us-east-1`,
 envío habilitado), así que cualquier buzón de ese dominio sirve como

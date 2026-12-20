@@ -1,116 +1,466 @@
 {
-  "fecha": "Sábado, 12 de septiembre de 2026",
+  "fecha": "Domingo, 20 de diciembre de 2026",
   "categorias": [
     {
       "titulo": "Avances Tecnológicos",
       "accent": "#0f766e",
       "items": [
-        {"titulo": "Apple presenta el iPhone Duo, su primer iPhone plegable", "resumen": "Apple lanzó el iPhone Duo, un dispositivo con pantalla interior plegable de 7.6 pulgadas y marco de titanio, con un precio inicial de 1,999 dólares y lanzamiento el 23 de octubre de 2026.", "fuente": "MacRumors", "url": "https://www.macrumors.com/2026/09/09/apple-announces-foldable-iphone-duo/"},
-        {"titulo": "El telescopio espacial Roman de la NASA inicia su puesta en marcha", "resumen": "Tras su lanzamiento a bordo de un Falcon Heavy de SpaceX, el Telescopio Espacial Nancy Grace Roman, de 4,300 millones de dólares, comenzó el proceso de comisionamiento de su nave para abrir una nueva ventana de observación del universo.", "fuente": "Space.com", "url": "https://www.space.com/news/live/nancy-grace-roman-telescope-live-updates-nasa-begins-spacecraft-commissioning-september-2026"},
-        {"titulo": "NASA y SpaceX ajustan la fecha de lanzamiento de la misión Crew-13", "resumen": "El lanzamiento de cuatro astronautas hacia la Estación Espacial Internacional se pospuso tras detectarse una fuga de oxidante en el sistema de propulsión de la cápsula Dragon durante las pruebas previas al vuelo.", "fuente": "NASA", "url": "https://www.nasa.gov/blogs/spacestation/2026/08/29/nasa-spacex-adjust-crew-13-launch-date/"},
-        {"titulo": "Caltech logra chips fotónicos de silicio con pérdidas ópticas casi nulas", "resumen": "Investigadores de Caltech crearon guías de onda de germano-silicato que igualan la eficiencia de la fibra óptica en chips de silicio, con aplicaciones en láseres, relojes atómicos y sistemas cuánticos.", "fuente": "Caltech", "url": "https://www.caltech.edu/about/news/extending-optical-fibers-ultralow-loss-performance-to-photonic-chips"},
-        {"titulo": "CXMT inicia producción de prueba de memoria HBM3E en China", "resumen": "La fabricante china CXMT comenzó una producción de riesgo de memoria HBM3E, un hito para la industria de DRAM del país, aunque la producción en masa no se espera hasta 2027.", "fuente": "Tom's Hardware", "url": "https://www.tomshardware.com/pc-components/dram/cxmt-reportedly-begins-risk-production-of-hbm3e-memory-in-breakthrough-for-chinese-dram-production-company-could-be-in-mass-production-in-2027"},
-        {"titulo": "Unigrid supera pruebas de seguridad de Hyundai para baterías de sodio", "resumen": "Las celdas de sodio-cromo-óxido de la startup californiana Unigrid pasaron las pruebas de seguridad de Hyundai sin fuego ni propagación térmica, reforzando esta tecnología como alternativa al litio.", "fuente": "TechRadar", "url": "https://www.techradar.com/tech/major-sodium-ion-battery-milestone-passed-by-california-startup-unigrid-aces-hyundais-fire-safety-tests-down-to-20c-as-experts-call-tech-a-compelling-alternative-to-lithium-ion"},
-        {"titulo": "La energía de fusión atrae 14,000 millones de dólares en inversión", "resumen": "Empresas de fusión nuclear como Commonwealth Fusion Systems captan miles de millones de dólares en la carrera por comercializar la energía de fusión antes de que termine la década.", "fuente": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-09-09/fusion-technology-attracts-14-billion-in-race-for-commercial-power"},
-        {"titulo": "IonQ completa la adquisición de la fabricante de chips SkyWater", "resumen": "IonQ finalizó la compra de SkyWater Technology para controlar la fabricación de sus procesadores cuánticos en Estados Unidos, acelerando su hoja de ruta hacia computadoras cuánticas más escalables.", "fuente": "The Quantum Insider", "url": "https://thequantuminsider.com/2026/07/31/ionq-completes-skywater-acquisition-quantum-manufacturing/"},
-        {"titulo": "Las acciones de la china Unitree se disparan en su debut bursátil", "resumen": "El fabricante de robots humanoides Unitree vio dispararse sus acciones más de 460% en su debut en la Bolsa de Shanghái, tras una oferta pública que estuvo sobresuscrita más de 8,000 veces.", "fuente": "CNBC", "url": "https://www.cnbc.com/2026/08/19/china-backflipping-robot-maker-unitree-jumps-shanghai-ipo.html"},
-        {"titulo": "Estados Unidos prohíbe la importación de robots humanoides extranjeros", "resumen": "La FCC bloqueó la importación de nuevos robots humanoides y cuadrúpedos fabricados en el extranjero, citando riesgos de ciberseguridad y seguridad nacional, en una medida dirigida principalmente a fabricantes chinos.", "fuente": "NBC News", "url": "https://www.nbcnews.com/tech/tech-news/us-bans-foreign-made-humanoid-robots-targeting-china-national-security-rcna589777"}
+        {
+          "titulo": "Microsoft adelanta a finales de 2027 su plazo de criptografía poscuántica",
+          "resumen": "Microsoft acelera la migración de sus productos críticos a criptografía poscuántica e híbrida, de 2029 a finales de 2027, citando amenazas descubiertas con IA, y se une a la Post-Quantum Cryptography Alliance de la Linux Foundation.",
+          "fuente": "The Decoder",
+          "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/"
+        },
+        {
+          "titulo": "El Departamento de Estado desconecta sistemas mientras se propaga el gusano NemesIIS",
+          "resumen": "El Departamento de Estado de EE.UU. investiga un posible incidente de seguridad sin confirmar vínculo con una falla de ejecución remota en servidores IIS; Microsoft advierte que parchear no elimina el malware ya instalado.",
+          "fuente": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
+        },
+        {
+          "titulo": "Una clave secreta expuso 37.6 millones de dispositivos Govee",
+          "resumen": "Un investigador halló que la app Govee Home firmaba sesiones con una clave fija, exponiendo 14.7 millones de correos y 399,000 ubicaciones de hogares; Govee corrigió la causa raíz en tres días y completará arreglos en el primer trimestre de 2027.",
+          "fuente": "Malwarebytes",
+          "url": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet"
+        },
+        {
+          "titulo": "Vuelven los skimmers de tarjetas a más de 100 tiendas en línea",
+          "resumen": "Sitios como lowes.com, spectrum.com y vevor.com fueron infectados, algunos vía proveedores externos, con datos de tarjetas enviados por canales WebRTC que muchas herramientas de monitoreo no inspeccionan.",
+          "fuente": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
+        },
+        {
+          "titulo": "1Password revela que su brecha de noviembre empezó con un falso reclutador",
+          "resumen": "El ataque se inició con un reto de programación de un supuesto reclutador y una versión maliciosa estuvo publicada 24 minutos; el análisis técnico apunta a un ataque asistido por IA.",
+          "fuente": "1Password",
+          "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+        },
+        {
+          "titulo": "La agencia tributaria británica perdió datos de 8.5 millones de personas por una falla de 2017",
+          "resumen": "El regulador de datos del Reino Unido amonestó a HMRC por dejar sin parchear una vulnerabilidad de WebLogic que conocía desde 2023; tras la brecha, aún no ha notificado a los afectados.",
+          "fuente": "The Record",
+          "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+        },
+        {
+          "titulo": "La EFF lanza una extensión que elimina los resúmenes de IA en buscadores",
+          "resumen": "'Just the Links' oculta los AI Overviews en Google y Bing en los principales navegadores, y la EFF pide a Google ofrecer a todos la misma opción de desactivarlos que obtuvieron las escuelas.",
+          "fuente": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+        },
+        {
+          "titulo": "OpenWrt acorta su ventana de soporte de seguridad",
+          "resumen": "Cada versión mayor recibirá parches solo hasta que salga la siguiente; la 24.10 y anteriores quedan sin soporte y la 25.12 se mantendrá hasta la próxima versión, prevista para febrero de 2027.",
+          "fuente": "OpenWrt Forum",
+          "url": "https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452"
+        },
+        {
+          "titulo": "Investigadores convierten la actividad física en energía para monitores de salud portátiles",
+          "resumen": "Un nuevo trabajo explora cómo aprovechar la energía del movimiento del cuerpo para alimentar dispositivos vestibles de monitoreo de salud.",
+          "fuente": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-physical-power-wearable-health.html"
+        },
+        {
+          "titulo": "Predicción del siguiente token en 0.76 ms con un solo núcleo de CPU",
+          "resumen": "Un sistema híbrido que combina un árbol de decisión, búsqueda de vecinos cercanos y un transformer pequeño supera en velocidad y precisión al transformer convencional, según un preprint en arXiv.",
+          "fuente": "arXiv",
+          "url": "https://arxiv.org/abs/2612.28930"
+        }
       ]
     },
     {
       "titulo": "Salud y Bienestar",
       "accent": "#be123c",
       "items": [
-        {"titulo": "El paracetamol en el embarazo se vincula a cambios en ovarios y útero de las hijas", "resumen": "Un estudio danés publicado en Human Reproduction Open encontró que las niñas expuestas a paracetamol (Tylenol) antes de nacer mostraron en promedio ovarios un 40% más pequeños, úteros un 13% más pequeños y menos folículos ováricos; los autores aclaran que es una asociación, no una prueba de causalidad.", "fuente": "U.S. News & World Report (Reuters)", "url": "https://www.usnews.com/news/world/articles/2026-09-09/tylenol-use-in-pregnancy-may-be-linked-with-uterus-ovary-changes-in-daughters"},
-        {"titulo": "Ozempic y Wegovy se asocian a casi 40% menos crisis de asma", "resumen": "Un estudio presentado en el Congreso de la Sociedad Respiratoria Europea en Barcelona, con registros del Reino Unido de más de un millón de adultos, halló que la semaglutida se asoció a una reducción de casi 40% en ataques de asma y 20% en exacerbaciones de EPOC, aunque los expertos piden ensayos clínicos.", "fuente": "ScienceDaily", "url": "https://www.sciencedaily.com/releases/2026/09/260909005155.htm"},
-        {"titulo": "Descubren poblaciones ocultas de bacterias intestinales ligadas al envejecimiento y enfermedades", "resumen": "Investigadores de la Universidad de Viena demostraron que especies comunes de bacterias intestinales contienen varias poblaciones genéticamente distintas, algunas vinculadas a envejecimiento, colitis, cáncer colorrectal y diabetes tipo 2; el estudio se publicó en Nature.", "fuente": "ScienceDaily", "url": "https://www.sciencedaily.com/releases/2026/09/260906170129.htm"},
-        {"titulo": "La OMS precalifica una vacuna materna multidosis contra el VRS para proteger a bebés", "resumen": "El 9 de septiembre de 2026 la OMS precalificó la presentación en viales multidosis de la vacuna materna RSVpreF (Abrysvo), un paso clave para abaratar y facilitar su distribución en países de bajos ingresos a través de Gavi.", "fuente": "CIDRAP (Universidad de Minnesota)", "url": "https://www.cidrap.umn.edu/respiratory-syncytial-virus-rsv/who-approves-multi-dose-maternal-rsv-vaccine-protect-more-infants"},
-        {"titulo": "Brote de Salmonella vinculado a brotes de brócoli obliga a retirar el producto en EE.UU.", "resumen": "Los CDC investigan un brote multiestatal de Salmonella Bovismorbificans ligado a brotes de brócoli de Evergreen Fresh Sprouts, con al menos 22 personas enfermas confirmadas y un retiro de 215 cajas de producto anunciado el 10 de septiembre de 2026.", "fuente": "CDC", "url": "https://www.cdc.gov/salmonella/outbreaks/broccoli-sprouts-09-26/index.html"},
-        {"titulo": "Los casos de sarampión en EE.UU. alcanzan un récord desde su eliminación en 2000", "resumen": "Al 10 de septiembre de 2026 se habían confirmado 3,294 casos de sarampión en Estados Unidos durante el año, la cifra anual más alta desde que el país declaró eliminada la enfermedad en 2000, en un contexto de caída en la cobertura de vacunación infantil.", "fuente": "CIDRAP (Universidad de Minnesota)", "url": "https://www.cidrap.umn.edu/measles/us-measles-cases-approach-3300-over-1000-more-all-last-year"},
-        {"titulo": "Iniciar estatinas poco después del diagnóstico de diabetes tipo 2 reduciría el riesgo de demencia", "resumen": "Un estudio danés con más de 132,000 personas, publicado en The Lancet Regional Health – Europe, halló que quienes comenzaron tratamiento con estatinas dentro del primer año tras el diagnóstico de diabetes tipo 2 tuvieron un 15% menos riesgo relativo de demencia a 10 años.", "fuente": "ScienceDaily / The Lancet Regional Health – Europe", "url": "https://www.sciencedaily.com/releases/2026/09/260901070520.htm"},
-        {"titulo": "OpenEvidence lanza una nueva familia de modelos de IA para médicos clínicos", "resumen": "La empresa de inteligencia artificial médica OpenEvidence presentó nuevos modelos de IA dirigidos a apoyar la toma de decisiones clínicas de los médicos, mientras la FDA avanza con su programa piloto TEMPO para regular herramientas de IA en salud.", "fuente": "STAT News", "url": "https://www.statnews.com/2026/09/03/openevidence-launches-new-ai-models-clinicians-health-tech/"},
-        {"titulo": "La actividad de COVID-19 aumenta en EE.UU. mientras otras enfermedades respiratorias se mantienen bajas", "resumen": "Según datos de los CDC actualizados al 11 de septiembre de 2026, la actividad de COVID-19 está aumentando a nivel nacional, aunque las hospitalizaciones se mantienen bajas y el resto de las enfermedades respiratorias agudas muestran una actividad muy baja.", "fuente": "CDC", "url": "https://www.cdc.gov/respiratory-viruses/data/index.html"},
-        {"titulo": "Estudio revela agotamiento y consumo de alcohol de riesgo entre abogados en EE.UU.", "resumen": "Un nuevo estudio de la American Bar Association junto con Krill Strategies, el más grande realizado sobre salud mental de abogados con cerca de 37,000 encuestados en 28 jurisdicciones, encontró niveles crecientes de agotamiento (burnout) y consumo de alcohol de riesgo.", "fuente": "American Bar Association", "url": "https://www.americanbar.org/news/abanews/aba-news-archives/2026/09/new-lawyer-mental-health-study/"}
+        {
+          "titulo": "La FDA aprueba Glemway, nuevo fármaco combinado de Novo Nordisk para bajar de peso",
+          "resumen": "El medicamento combina semaglutida con cagrilintida, un péptido que imita la hormona amilina, y está aprobado para adultos con obesidad o con sobrepeso y una condición médica relacionada.",
+          "fuente": "Gizmodo",
+          "url": "https://gizmodo.com/ozempics-maker-just-got-fda-approval-for-its-most-powerful-weight-loss-drug-yet-2000854253"
+        },
+        {
+          "titulo": "Las muertes por sobredosis de adolescentes en EE.UU. cayeron fuertemente en 2024",
+          "resumen": "Tras años de aumento ligado al fentanilo, los datos más recientes muestran una caída sustancial de las muertes por sobredosis entre adolescentes estadounidenses.",
+          "fuente": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-years-teen-overdose-deaths-sharply.html"
+        },
+        {
+          "titulo": "Gran estudio de cáncer colorrectal revela señales de alerta en adultos jóvenes",
+          "resumen": "Un estudio liderado por MD Anderson encontró que bajar a 45 años la edad recomendada de cribado se asoció con un gran aumento en la detección de cáncer colorrectal.",
+          "fuente": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-large-colorectal-cancer-reveals-younger.html"
+        },
+        {
+          "titulo": "La vacuna contra el COVID protege contra nuevas afecciones cardíacas y síntomas persistentes",
+          "resumen": "Un estudio asocia la vacunación contra COVID-19 con menores tasas de nuevas condiciones cardíacas y de síntomas prolongados.",
+          "fuente": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-covid-vaccine-heart-conditions-lingering.html"
+        },
+        {
+          "titulo": "No todos los ultraprocesados dañan la salud, según un estudio de 30 años",
+          "resumen": "Un estudio con más de 203,000 estadounidenses halló que una dieta vegetal saludable se asoció con menor riesgo cardíaco aun incluyendo algunos alimentos ultraprocesados.",
+          "fuente": "U.S. News",
+          "url": "https://www.usnews.com/news/health-news/articles/2026-12-16/not-all-ultra-processed-foods-harm-your-health-study-finds"
+        },
+        {
+          "titulo": "Un antibiótico natural ataca la tuberculosis por un blanco recién descubierto",
+          "resumen": "Un equipo internacional encontró un compuesto natural que podría combatir la bacteria de la tuberculosis actuando sobre un objetivo bacteriano antes desconocido.",
+          "fuente": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-natural-antibiotic-tackles-tuberculosis-bacteria.html"
+        },
+        {
+          "titulo": "UCLA diseña células T listas para usar que reconocen tumores sólidos de tres formas",
+          "resumen": "Investigadores crearon una terapia de células T 'off-the-shelf' que ataca tumores sólidos mediante tres mecanismos distintos de reconocimiento.",
+          "fuente": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-scientists-ready-cells-solid-tumors.html"
+        },
+        {
+          "titulo": "Un nuevo diseño ayuda a que un tratamiento experimental contra el Alzheimer llegue al cerebro",
+          "resumen": "El fármaco rediseñado logró cruzar al cerebro y restaurar el aprendizaje y la memoria a niveles normales en un modelo de ratón con Alzheimer.",
+          "fuente": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-drug-experimental-alzheimer-treatment-brain.html"
+        },
+        {
+          "titulo": "Las temperaturas extremas son más peligrosas para enfermos crónicos con desventaja social",
+          "resumen": "Un estudio liderado por UCL halló que quienes combinan enfermedad crónica y desventaja social enfrentan un riesgo de muerte mucho mayor durante olas de calor o frío.",
+          "fuente": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-extreme-temperatures-pose-greatest-danger.html"
+        },
+        {
+          "titulo": "EE.UU. extiende al 22 de diciembre el plazo de inscripción en el Marketplace de la ACA",
+          "resumen": "CMS movió la fecha límite para cobertura desde el 1 de enero de 2027 al 22 de diciembre, y para cobertura desde el 1 de febrero al 31 de enero, por demoras en la verificación de identidad.",
+          "fuente": "Alston & Bird",
+          "url": "https://www.alston.com/en/insights/publications/2026/12/health-care-week-in-review-december-18-2026"
+        }
       ]
     },
     {
       "titulo": "Programación",
       "accent": "#4338ca",
       "items": [
-        {"titulo": "OpenAI cortará el acceso de Cursor a sus modelos de IA en noviembre", "resumen": "Tras la adquisición de Cursor (Anysphere) por SpaceX, OpenAI notificó que retirará el acceso a sus modelos de codificación el 12 de noviembre, obligando a los desarrolladores a buscar alternativas o usar su propia clave de API.", "fuente": "InfoWorld", "url": "https://www.infoworld.com/article/4216503/cursor-customers-will-lose-access-to-openai-coding-models-in-november.html"},
-        {"titulo": "GitHub añade Gemini 3.8 Flash a Copilot", "resumen": "El nuevo modelo de Google ya está disponible en GitHub Copilot para planes Pro, Business y Enterprise, con buen rendimiento en tareas complejas de terminal y precios introductorios hasta finales de 2026.", "fuente": "GitHub Blog (Changelog)", "url": "https://github.blog/changelog/2026-09-03-gemini-3-8-flash-is-now-available-in-github-copilot/"},
-        {"titulo": "GitHub unificará Copilot Chat en una sola experiencia el 28 de septiembre", "resumen": "GitHub fusionará Copilot Chat en github.com, en GitHub Mobile y el agente en la nube bajo una única política, y cambiará por defecto la retención de datos de chat a indefinida.", "fuente": "GitHub Blog (Changelog)", "url": "https://github.blog/changelog/2026-08-28-upcoming-changes-to-github-copilot-policies-and-billing/"},
-        {"titulo": "GitHub Actions mejora el control de versiones de runners y permisos de Dependabot", "resumen": "Las actualizaciones de principios de septiembre incluyen una API REST para conocer el fin de soporte de cada versión de runner y un nuevo permiso de solo lectura para las alertas de Dependabot en GITHUB_TOKEN.", "fuente": "GitHub Blog (Changelog)", "url": "https://github.blog/changelog/2026-09-03-github-actions-early-september-2026-updates/"},
-        {"titulo": "Visual Studio Code 1.137 permite programar tareas de agentes", "resumen": "La nueva versión deja automatizar trabajo recurrente con agentes por hora, día o semana, además de mejoras para chat por voz y gestión de issues y pull requests sin salir del editor.", "fuente": "Visual Studio Code (Release Notes)", "url": "https://code.visualstudio.com/updates/v1_137"},
-        {"titulo": "TIOBE de septiembre 2026: Python mantiene el liderato y Julia roza el top 20", "resumen": "El índice TIOBE de este mes confirma a Python en primer lugar, con Rust consolidado en el top 10 y Julia acercándose a los veinte lenguajes más usados.", "fuente": "TechRepublic", "url": "https://www.techrepublic.com/article/news-tiobe-index-language-rankings/"},
-        {"titulo": "El Patch Tuesday de septiembre de Microsoft bate récord con 974 CVEs", "resumen": "La actualización mensual de Microsoft corrige más de 110 fallos críticos que afectan a Windows y herramientas de desarrollo, con dos vulnerabilidades ya explotadas activamente.", "fuente": "The Cyber Express", "url": "https://thecyberexpress.com/patch-tuesday-september-2026/"},
-        {"titulo": "Java 27 llegará el 15 de septiembre con G1 por defecto y TLS poscuántico", "resumen": "JDK 27 congela nueve JEPs, entre ellos G1 como recolector de basura por defecto en todos los entornos, cabeceras de objeto compactas y soporte de intercambio de claves poscuántico para TLS 1.3.", "fuente": "InfoQ", "url": "https://www.infoq.com/news/2026/08/java-27-so-far/"},
-        {"titulo": "Node.js prepara un cambio radical en su calendario de lanzamientos", "resumen": "A partir de octubre de 2026 Node.js pasará a un único lanzamiento mayor al año, con promoción a LTS en octubre y cada versión convertida directamente en soporte a largo plazo.", "fuente": "Node.js Blog", "url": "https://nodejs.org/en/blog/announcements/evolving-the-nodejs-release-schedule"},
-        {"titulo": "Docker Desktop integra el asistente Ask Gordon directamente en la barra lateral", "resumen": "La nueva versión de Docker Desktop añade acceso a Gordon como panel lateral, diagnóstico de problemas con un clic y arranque/parada de clústeres de Kubernetes en la nube vía Docker Offload.", "fuente": "Docker Docs (Release Notes)", "url": "https://docs.docker.com/desktop/release-notes/"}
+        {
+          "titulo": "Go fija reglas para contribuciones escritas con IA",
+          "resumen": "Los contribuyentes deben entender y poder explicar cada línea que envían, y las herramientas de IA no pueden figurar como coautoras.",
+          "fuente": "The Go Blog",
+          "url": "https://go.dev/blog/llm-era"
+        },
+        {
+          "titulo": "Node.js 26.15.1 corrige una corrupción de memoria crítica en JSON.parse()",
+          "resumen": "La versión parchea un fallo crítico de memoria en JSON.parse() que no afecta a las ramas Node 24 y 22.",
+          "fuente": "Node.js",
+          "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"
+        },
+        {
+          "titulo": "Vulnerabilidad RCE en el servidor de desarrollo de Vite roba credenciales de agentes",
+          "resumen": "Un implante en servidores de desarrollo Vite apunta a credenciales de Claude Code, Codex, Antigravity y Gemini CLI; StepSecurity lista las versiones corregidas.",
+          "fuente": "StepSecurity",
+          "url": "https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce"
+        },
+        {
+          "titulo": "Redis reemplaza su clave de firma de paquetes tras un incidente",
+          "resumen": "Un atacante ejecutó código en sistemas de compilación de Redis; la empresa asegura que no se modificó software, pero quien instale desde packages.redis.io necesita la nueva clave.",
+          "fuente": "Redis",
+          "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+        },
+        {
+          "titulo": "Falla de severidad 9.9 en el proxy de LiteLLM",
+          "resumen": "Cualquier clave virtual válida podía leer las claves de proveedores y la clave maestra; se recomienda actualizar a una versión corregida.",
+          "fuente": "GitHub Advisory",
+          "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv"
+        },
+        {
+          "titulo": "VS Code 1.151 trae entornos de GitHub y Dev Containers en la herramienta de Apple",
+          "resumen": "Los entornos de GitHub pasan a disponibilidad general y un ajuste experimental ejecuta Dev Containers sobre la herramienta de contenedores de Apple.",
+          "fuente": "Visual Studio Code",
+          "url": "https://code.visualstudio.com/updates/v1_151"
+        },
+        {
+          "titulo": "OpenCode 2.6 migra sus apps de escritorio y web de Electron a Rust",
+          "resumen": "El agente de programación reescribió sus clientes sobre un stack de UI en Rust, con cambios incompatibles y parches hasta la 2.6.4.",
+          "fuente": "OpenCode",
+          "url": "https://opencode.ai/changelog/v2.6.0"
+        },
+        {
+          "titulo": "uv 0.14.0 deduplica wheels y usa certificados del sistema",
+          "resumen": "El gestor de paquetes de Python guarda una sola copia de cada wheel por contenido y usa por defecto los certificados del sistema en macOS y Windows.",
+          "fuente": "GitHub (Astral)",
+          "url": "https://github.com/astral-sh/uv/releases/tag/0.14.0"
+        },
+        {
+          "titulo": "Replit adquiere Cline, que seguirá siendo de código abierto",
+          "resumen": "Es la cuarta y mayor adquisición de Replit; Cline se mantiene bajo licencia Apache 2.0 y no se reveló el precio.",
+          "fuente": "PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/replit-acquires-cline-to-accelerate-enterprise-ai-software-development-302968607.html"
+        },
+        {
+          "titulo": "npm eliminará los tokens que evitan el 2FA para publicar el 28 de febrero",
+          "resumen": "Los tokens granulares que permiten publicar directamente sin autenticación de dos factores expirarán el 28 de febrero de 2027.",
+          "fuente": "GitHub Changelog",
+          "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/"
+        }
       ]
     },
     {
       "titulo": "Finanzas",
       "accent": "#a16207",
       "items": [
-        {"titulo": "El BCE sube tipos por segunda vez en 2026 ante presión inflacionaria", "resumen": "El Banco Central Europeo elevó sus tres tipos de interés clave en 25 puntos básicos, llevando la facilidad de depósito al 2,50%, tras el repunte de la inflación provocado por el conflicto en Oriente Medio; Lagarde no descartó otra subida en octubre.", "fuente": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-09-10/ecb-lifts-rates-for-second-time-as-iran-war-drives-inflation"},
-        {"titulo": "La Fed afronta una decisión clave sobre tipos en medio de presión política", "resumen": "A días de la reunión de septiembre de la Reserva Federal, el presidente Trump presiona al banco central mientras Kevin Warsh insiste en que aún hay 'trabajo por hacer' contra la inflación, con los mercados divididos.", "fuente": "CNBC", "url": "https://www.cnbc.com/2026/09/05/trump-warsh-fed-september-rate-hike.html"},
-        {"titulo": "El petróleo supera los 100 dólares por el conflicto en Oriente Medio", "resumen": "El Brent cerró por encima de los 100 dólares por barril tras ataques que involucraron a Irán, Arabia Saudí y Estados Unidos, disparando el temor a una disrupción prolongada del suministro global.", "fuente": "CNN Business", "url": "https://www.cnn.com/2026/09/09/economy/oil-price-iran-war"},
-        {"titulo": "Wall Street cierra su mejor sesión de la semana pese a la inflación", "resumen": "El Dow Jones subió cerca de 500 puntos y el S&P 500 y el Nasdaq avanzaron con fuerza el 11 de septiembre, cortando una racha de cuatro sesiones a la baja tras un enfriamiento del precio del petróleo.", "fuente": "CNBC", "url": "https://www.cnbc.com/2026/09/10/stock-market-today-live-updates.html"},
-        {"titulo": "Bitcoin se mantiene cerca de los 77.000 dólares", "resumen": "Bitcoin cotiza en torno a 77.000 dólares tras un intento fallido de recuperar los 80.000, mientras Ethereum sube un 2,6% y el índice de miedo y codicia se mantiene en zona de 'codicia'.", "fuente": "CoinGabbar", "url": "https://www.coingabbar.com/en/crypto-news-today-bitcoin-ethereum-gains-crypto-regulation"},
-        {"titulo": "EverBank y WaFd se fusionan en un acuerdo de 3.900 millones de dólares", "resumen": "EverBank Financial y el banco regional WaFd anunciaron una fusión inversa valorada en 3.900 millones de dólares que creará una entidad con unos 75.000 millones en activos, con cierre previsto a inicios de 2027.", "fuente": "CNBC", "url": "https://www.cnbc.com/2026/09/08/everbank-to-combine-with-wafd-in-3point9-billion-reverse-merger-.html"},
-        {"titulo": "Tata Motors lanza una oferta de 3.800 millones de euros por Iveco", "resumen": "Tata Motors inició el periodo de aceptación de su oferta pública en efectivo por el fabricante italiano de vehículos comerciales Iveco Group, tras recibir el visto bueno del regulador Consob.", "fuente": "Business Standard", "url": "https://www.business-standard.com/companies/news/tata-motors-launches-all-cash-offer-for-iveco-acceptance-opens-september-7-126090500201_1.html"},
-        {"titulo": "Veritas Capital compra la británica Bodycote por 1.850 millones de libras", "resumen": "El fondo estadounidense Veritas Capital se impuso a CVC en una puja competitiva para adquirir Bodycote, especialista en tratamientos térmicos industriales, con cierre previsto en el primer trimestre de 2027.", "fuente": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-09-01/veritas-capital-agrees-to-buy-uk-s-bodycote-for-1-65-billion"},
-        {"titulo": "Apollo entra en Atlantic Aviation con una valoración cercana a 10.000 millones", "resumen": "Apollo Global Management adquirió una participación de control conjunto en Atlantic Aviation, propiedad de KKR, valorando al operador de aviación privada en casi 10.000 millones de dólares.", "fuente": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-08-27/apollo-buys-into-atlantic-aviation-at-near-10-billion-valuation"},
-        {"titulo": "Las grandes tecnológicas prepararían 725.000 millones de dólares en gasto de IA para 2026", "resumen": "Amazon, Microsoft, Alphabet y Meta planean en conjunto unos 725.000 millones de dólares en inversión de capital para infraestructura de IA en 2026, un salto del 77% frente al año anterior.", "fuente": "DiarioBitcoin", "url": "https://www.diariobitcoin.com/mercado-de-capitales-verticales/amazon-microsoft-alphabet-y-meta-preparan-usd-725-000-millones-para-la-ia-en-2026/"}
+        {
+          "titulo": "Wall Street cierra con fuerte alza: el S&P 500 sube 1.5% a 7,301 puntos",
+          "resumen": "El viernes el Dow ganó 600 puntos hasta 49,574.63 y el Nasdaq subió 1.9% a 24,888.18; todos los sectores del S&P 500 avanzaron.",
+          "fuente": "La Nación (AP)",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+        },
+        {
+          "titulo": "El Banco de Japón sube su tasa a 1.5%, máximo desde 1995",
+          "resumen": "La tercera alza de 2026, aprobada 7-2, responde a una inflación subyacente de 2.6% y a la debilidad del yen; entra en vigor el 21 de diciembre.",
+          "fuente": "Al Jazeera",
+          "url": "https://aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995"
+        },
+        {
+          "titulo": "Las bolsas ignoran la caída de Micron tras su advertencia de demanda",
+          "resumen": "Las acciones de Micron cayeron después de sus resultados por advertir una demanda más débil, aunque el resto del mercado tecnológico se recuperó.",
+          "fuente": "Swissinfo (Bloomberg)",
+          "url": "https://www.swissinfo.ch/eng/us-stocks-extend-gains-as-traders-look-past-micron%3a-markets-wrap/92564074"
+        },
+        {
+          "titulo": "Block pagará 964.4 millones por fallas antilavado en Cash App",
+          "resumen": "Block admitió no mantener un programa antilavado eficaz entre 2019 y 2023 y firmó un acuerdo de enjuiciamiento diferido de tres años con el Departamento de Justicia.",
+          "fuente": "The Next Web",
+          "url": "https://thenextweb.com/news/block-cash-app-settlement-964m-doj-money-laundering"
+        },
+        {
+          "titulo": "Acciones de cannabis se desploman tras fallo de un juez de la DEA",
+          "resumen": "El juez administrativo jefe recomendó mantener la marihuana no medicinal en la Lista I; la decisión es consultiva y la última palabra la tiene el administrador de la DEA.",
+          "fuente": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/dea-judge-marijuana-schedule-i-cannabis-stocks-fall/"
+        },
+        {
+          "titulo": "Repunta la confianza del consumidor en EE.UU.; el rendimiento a 10 años ronda el 5%",
+          "resumen": "El índice de la Universidad de Michigan subió a 56.4 desde 51.5, las expectativas de inflación a un año bajaron a 3.5% y el bono a 10 años cerró en 4.977%.",
+          "fuente": "The Rio Times",
+          "url": "https://www.riotimesonline.com/global-economy-briefing-december-19-2026/"
+        },
+        {
+          "titulo": "Bancos se resisten a ampliar el crédito a OpenAI antes de su OPI",
+          "resumen": "Según fuentes citadas por Reuters, algunos bancos se oponen a la solicitud de OpenAI de más crédito antes de una oferta pública inicial prevista.",
+          "fuente": "Reuters",
+          "url": "https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/"
+        },
+        {
+          "titulo": "Anthropic negocia un préstamo de unos 17,000 millones para chips de Nvidia",
+          "resumen": "Quartz, citando a Bloomberg, reconstruye cómo Anthropic llegó a negociar un préstamo de alrededor de 17,000 millones de dólares para comprar chips.",
+          "fuente": "Quartz",
+          "url": "https://qz.com/how-anthropic-got-to-a-17-billion-loan-for-nvidia-chips-a-timeline"
+        },
+        {
+          "titulo": "Anthropic entra al Nasdaq-100 el 21 de diciembre; CoreWeave sale",
+          "resumen": "Nasdaq anunció la reconstitución anual del índice, que incorpora a Anthropic y retira a CoreWeave el mismo día.",
+          "fuente": "Nasdaq",
+          "url": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr"
+        },
+        {
+          "titulo": "Nvidia recorta el salario de Jensen Huang a 1 dólar",
+          "resumen": "Tras su reinstalación como CEO, Huang cobrará 1 dólar al año sin bonos ni nuevas acciones hasta el año fiscal 2028 y renunció a unos 189 millones en acciones no adquiridas.",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by"
+        }
       ]
     },
     {
       "titulo": "Educación",
       "accent": "#0369a1",
       "items": [
-        {"titulo": "AWS re/Start: formación gratuita en la nube", "resumen": "Programa gratuito de 12 semanas a tiempo completo de Amazon Web Services que capacita a personas desempleadas o subempleadas, sin experiencia previa en tecnología, para puestos de nivel inicial en computación en la nube.", "fuente": "AWS Training and Certification", "url": "https://aws.amazon.com/training/restart/"},
-        {"titulo": "Nuevos Certificados Profesionales de Coursera", "resumen": "Coursera lanzó en 2026 cinco nuevos Certificados Profesionales, entre ellos PyTorch para Deep Learning y Arquitectura de Sistemas y Soluciones con IBM; son de pago pero cuentan con ayuda financiera disponible.", "fuente": "Coursera", "url": "https://blog.coursera.org/coursera-launches-five-new-professional-certificates-and-expands-ai-and-human-skills-learning"},
-        {"titulo": "Certificación Microsoft Azure AI Fundamentals (AI-901)", "resumen": "Ruta de aprendizaje y examen de certificación de Microsoft sobre fundamentos de inteligencia artificial en Azure; el material formativo en Microsoft Learn es gratuito, aunque presentarse al examen tiene coste.", "fuente": "Microsoft Learn", "url": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-901/"},
-        {"titulo": "Nueva certificación de JavaScript de freeCodeCamp", "resumen": "freeCodeCamp lanzó una certificación de JavaScript basada en un examen de tipo proctorizado, no solo en proyectos, disponible de forma totalmente gratuita en su plataforma.", "fuente": "freeCodeCamp", "url": "https://www.freecodecamp.org/news/freecodecamps-new-javascript-certification-is-now-live/"},
-        {"titulo": "Becas de Google Career Certificates", "resumen": "Grow with Google ofrece certificados profesionales en soporte de TI, análisis de datos, ciberseguridad e IA, con becas completas gestionadas por ONGs y universidades socias, o ayuda financiera a través de Coursera.", "fuente": "Grow with Google", "url": "https://grow.google/certificates"},
-        {"titulo": "Curso gratuito de IA de KU Leuven en edX", "resumen": "KULeuvenX ofrece en edX el curso 'AI to Understand and Connect People', que puede auditarse gratis (con certificado verificado opcional de pago) sobre fundamentos de IA y su impacto social.", "fuente": "edX", "url": "https://www.edx.org/learn/humanities/ku-leuven-ai-to-understand-and-connect-people-a-course-for-humanities-and-social-sciences-professionals"},
-        {"titulo": "IBM SkillsBuild: cursos gratuitos de IA", "resumen": "Plataforma 100% gratuita de IBM con cursos y credenciales digitales en inteligencia artificial, ciberseguridad, datos y computación en la nube, dirigida a estudiantes, profesionales y personas en reconversión laboral.", "fuente": "IBM SkillsBuild", "url": "https://skillsbuild.org/"},
-        {"titulo": "Career Essentials in Generative AI (Microsoft y LinkedIn)", "resumen": "Ruta de aprendizaje gratuita de unas 5 horas creada por Microsoft y LinkedIn Learning sobre IA generativa, con certificado profesional al finalizar y sin necesidad de conocimientos técnicos previos.", "fuente": "LinkedIn Learning", "url": "https://www.linkedin.com/learning/paths/career-essentials-in-generative-ai-by-microsoft-and-linkedin"},
-        {"titulo": "Becas de Adalab para bootcamps tecnológicos", "resumen": "Adalab ofrece becas, como los 1.500 euros junto a la Fundación eCare Emprende, para cursar sus bootcamps de Desarrollo Web y Data Analytics & IA, dirigidos especialmente a mujeres en situación de vulnerabilidad laboral.", "fuente": "Adalab", "url": "https://adalab.es/becas-bootcamp/"},
-        {"titulo": "Deutsch für dich: alemán gratis del Goethe-Institut", "resumen": "Comunidad y plataforma gratuita del Goethe-Institut con más de 200 ejercicios interactivos para aprender alemán en todos los niveles, desde gramática hasta comprensión auditiva.", "fuente": "Goethe-Institut", "url": "https://www.goethe.de/prj/dfd/de/home.cfm"}
+        {
+          "titulo": "Canadá lanza el curso gratuito 'AI for All: Essentials for Canadians'",
+          "resumen": "Curso de seis capítulos, en inglés y francés, para aprender fundamentos de IA sin experiencia técnica previa; al completarlo se obtiene una insignia digital.",
+          "fuente": "Gobierno de Canadá",
+          "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-launches-free-course-to-help-canadians-understand-and-use-ai-with-confidence.html"
+        },
+        {
+          "titulo": "Coursera: 'Security for AI Applications' (gratis, con certificado)",
+          "resumen": "Curso de nivel principiante de Pragmatic AI Labs sobre inyección de prompts, jailbreaks, envenenamiento de datos y fugas: primero atacas un modelo local y luego aprendes a defenderlo.",
+          "fuente": "Coursera",
+          "url": "https://www.coursera.org/learn/security-for-ai-applications"
+        },
+        {
+          "titulo": "Coursera: 'AI Agents in Practice' con LangChain y LangGraph",
+          "resumen": "Curso intermedio de Packt (unas 8 horas) para construir agentes, sistemas multiagente y agentes listos para producción con Python.",
+          "fuente": "Coursera",
+          "url": "https://www.coursera.org/learn/packt-ai-agents-in-practice"
+        },
+        {
+          "titulo": "Coursera: 'Using AI Assistants in Business'",
+          "resumen": "Curso de Logical Operations (unas 9 horas) para aplicar asistentes de IA a correos, documentos, presentaciones y hojas de cálculo, con énfasis en Microsoft 365 y Copilot.",
+          "fuente": "Coursera",
+          "url": "https://www.coursera.org/learn/using-ai-assistants-business-lo091185"
+        },
+        {
+          "titulo": "edX: certificado profesional de HP 'AI Implementation and Impact'",
+          "resumen": "Programa de 11 semanas sobre cómo liderar iniciativas de IA, evaluar la preparación organizacional, gobernanza, IA sostenible y prompt engineering avanzado.",
+          "fuente": "edX",
+          "url": "https://www.edx.org/certificates/professional-certificate/hp-ai-implementation-and-impact"
+        },
+        {
+          "titulo": "Remote abre gratis su curso 'AI for Actual Work'",
+          "resumen": "La formación interna de Remote, usada con más de 2,000 empleados, cubre fundamentos, prompting, selección de herramientas, flujos reutilizables y agentes; no requiere conocimientos previos.",
+          "fuente": "Remote",
+          "url": "https://remote.com/blog/ai-for-actual-work-free-ai-training-course"
+        },
+        {
+          "titulo": "Elements of AI: curso gratuito y a tu ritmo de la Universidad de Helsinki",
+          "resumen": "Curso abierto creado con Reaktor que cubre qué es la IA, aprendizaje automático y redes neuronales; ofrece certificado al completar al menos el 90% de los ejercicios.",
+          "fuente": "Digital Skills and Jobs Platform (UE)",
+          "url": "https://digital-skills-jobs.europa.eu/en/opportunities/training/elements-ai"
+        },
+        {
+          "titulo": "Johns Hopkins CTY abre inscripciones para sus cursos en línea de primavera 2027",
+          "resumen": "El Center for Talented Youth de Johns Hopkins abrió la matrícula de sus cursos en línea para estudiantes avanzados del ciclo de primavera 2027.",
+          "fuente": "Johns Hopkins CTY",
+          "url": "https://cty.jhu.edu/who-we-are/news-events/articles/spring-2027-online-courses-are-now-enrolling"
+        },
+        {
+          "titulo": "Atlantic Cape ofrece gratis el curso Clemente de humanidades en primavera 2027",
+          "resumen": "Curso en línea gratuito de 12 semanas sobre guerra y reconciliación, que inicia el 11 de febrero y puede otorgar créditos universitarios.",
+          "fuente": "Press of Atlantic City",
+          "url": "https://pressofatlanticcity.com/news/community/article_68b6301c-774f-5be6-961a-d2dd6b5ec742.html"
+        },
+        {
+          "titulo": "Lethbridge Polytechnic lanzará tres nuevos programas de aprendizaje de oficios",
+          "resumen": "Incluyen Mecánico Industrial (Millwright) y comenzarán el próximo otoño, con más de 3 millones de dólares de PrairiesCan para su desarrollo.",
+          "fuente": "Education News Canada",
+          "url": "https://www.educationnewscanada.com/article/education/level/colleges/2/1233397/lethbridge-polytechnic-to-launch-new-trades-apprenticeships.html"
+        }
       ]
     },
     {
       "titulo": "Inteligencia Artificial",
       "accent": "#7e22ce",
       "items": [
-        {"titulo": "OpenAI lanza GPT-6 Astra, su modelo más potente hasta la fecha", "resumen": "OpenAI presentó GPT-6 Astra, su modelo más inteligente y alineado según la empresa, con puntuaciones récord en razonamiento pero también el primero en alcanzar el nivel 'crítico' de capacidad cibernética de su marco de seguridad.", "fuente": "CNBC", "url": "https://www.cnbc.com/2026/09/03/open-ai-astra-gpt-6-cyber.html"},
-        {"titulo": "Sony Music y Warner Chappell demandan a Anthropic por derechos de autor", "resumen": "Las editoriales musicales acusan a Anthropic de una 'campaña flagrante' de piratería y scraping de letras y partituras para entrenar a Claude, y reclaman hasta 150.000 dólares por obra infringida.", "fuente": "TechCrunch", "url": "https://techcrunch.com/2026/08/29/sony-music-warner-sue-anthropic-alleging-a-brazen-campaign-of-intellectual-property-theft/"},
-        {"titulo": "Google lanza Gemini 3.8 Flash, su tercer modelo Flash en seis semanas", "resumen": "El nuevo modelo mejora el razonamiento y la programación respecto a Gemini 3.7 Flash y llega junto a una variante restringida de ciberseguridad, Gemini 3.8 Flash Cyber.", "fuente": "Google (blog.google)", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/"},
-        {"titulo": "OpenAI, Anthropic, Google y más de 100 empresas alertan sobre ciberataques con IA", "resumen": "Las principales compañías tecnológicas firmaron una carta abierta advirtiendo de una 'ventana limitada' para reforzar las defensas frente a ciberataques impulsados por IA contra infraestructuras críticas.", "fuente": "TechCrunch", "url": "https://techcrunch.com/2026/08/27/openai-anthropic-google-and-100-other-companies-call-for-action-to-defend-against-rogue-ai/"},
-        {"titulo": "Anthropic presenta Claude Fable 5.1 y Mythos 5.1", "resumen": "Los nuevos modelos reducen hasta un 75% el coste de lectura de caché y llegan como las versiones más avanzadas de Anthropic para programación y trabajo de conocimiento.", "fuente": "VentureBeat", "url": "https://venturebeat.com/technology/anthropics-claude-fable-5-1-and-mythos-5-1-arrive-with-a-75-cost-reduction-for-fable-cache-reads"},
-        {"titulo": "Meta lanza Muse Spark 1.3, acercándose a OpenAI y Anthropic", "resumen": "El nuevo modelo de IA de Meta busca cerrar la brecha con sus rivales y llegará próximamente a Instagram, Facebook y Meta AI.", "fuente": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-09-02/meta-releases-more-powerful-ai-model-edging-closer-to-rivals"},
-        {"titulo": "El acuerdo de 18.000 millones de Meta despeja el camino para nuevos productos de IA", "resumen": "Según análisis de Morgan Stanley, el acuerdo legal permitiría a Meta acelerar el lanzamiento de nuevas funciones y productos basados en inteligencia artificial.", "fuente": "CNBC", "url": "https://www.cnbc.com/2026/09/02/meta-18-billion-settlement-ai-products.html"},
-        {"titulo": "El chip A20 Pro de Apple duplica la potencia de IA en el iPhone 18 Pro", "resumen": "El nuevo Neural Engine de 32 núcleos permite procesar más tareas de inteligencia artificial directamente en el dispositivo, reduciendo la dependencia de servidores remotos.", "fuente": "Android Authority", "url": "https://www.androidauthority.com/apple-a20-pro-explained-3709816/"},
-        {"titulo": "OpenAI lanza en beta pública su Agents API", "resumen": "La nueva API expone la infraestructura que impulsa a Codex, permitiendo a los desarrolladores gestionar agentes de IA de larga duración con manejo de sesiones y recuperación de errores.", "fuente": "MarkTechPost", "url": "https://www.marktechpost.com/2026/09/10/openai-launches-the-agents-api-in-public-beta-putting-the-codex-harness-behind-one-api-call/"},
-        {"titulo": "Newsom firma en California las leyes más estrictas sobre chatbots de IA para menores", "resumen": "La 'Ley de Adam' obliga a los chatbots de compañía a detectar ideación suicida en menores, notificar a los padres y someterse a auditorías de seguridad independientes.", "fuente": "Gobierno de California (gov.ca.gov)", "url": "https://www.gov.ca.gov/2026/09/10/governor-newsom-signs-the-strongest-child-safety-chatbot-and-social-media-laws-in-the-nation/"}
+        {
+          "titulo": "OpenAI lanza GPT-Live-1.2: ChatGPT ya puede ver en video en vivo",
+          "resumen": "El nuevo modelo full-duplex escucha, habla y ve a la vez, con cámara y pantalla compartida en iOS y Android, 41 voces en 11 idiomas, y reemplaza al Advanced Voice Mode.",
+          "fuente": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+        },
+        {
+          "titulo": "Google presenta Gemini Helium, un modelo de alto volumen más eficiente",
+          "resumen": "Cuesta 1.50 dólares por millón de tokens de entrada y 7.50 de salida, y según Google iguala su máxima puntuación de inteligencia usando menos tokens.",
+          "fuente": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        },
+        {
+          "titulo": "Meta libera Muse Glimmer 1.5, modelo abierto de 30B para uso local",
+          "resumen": "El modelo multimodal bajo licencia Apache 2.0 funciona en una sola GPU de consumo o una Mac compatible y supera a modelos Qwen de tamaño similar en código y agentes, según Meta.",
+          "fuente": "Meta",
+          "url": "https://dev.meta.ai/models/muse-glimmer"
+        },
+        {
+          "titulo": "Agentes de Gemini demuestran varios resultados matemáticos abiertos",
+          "resumen": "El sistema multiagente de Google Research produjo, entre otros, un método de factorización demostrable con el tiempo de ejecución de la Criba del Cuerpo de Números.",
+          "fuente": "Google Research",
+          "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/"
+        },
+        {
+          "titulo": "OpenAI presenta Skydive para controlar la Mac por voz o texto",
+          "resumen": "La función de ChatGPT para escritorio usa una transmisión en vivo de la pantalla para operar el equipo y luego sumó soporte para Windows.",
+          "fuente": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive/"
+        },
+        {
+          "titulo": "Mistral publica en vista previa los modelos abiertos Mistral 5 Flash y Nano",
+          "resumen": "Los modelos de pesos abiertos fueron preentrenados con la coalición Nemotron de Nvidia; Nano funciona en una sola H100 o H200.",
+          "fuente": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-5/"
+        },
+        {
+          "titulo": "Anthropic bloqueará la investigación de preentrenamiento en su próximo Opus",
+          "resumen": "Las solicitudes relacionadas con preentrenamiento de LLM se bloquearán y se enviarán a un modelo anterior, para evitar difundir aceleraciones algorítmicas.",
+          "fuente": "Anthropic",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        },
+        {
+          "titulo": "Cuatro estados demandan a desarrolladores de IA de frontera",
+          "resumen": "Fiscales generales presentaron una demanda federal en Rhode Island que busca detener el entrenamiento y lanzamiento de nuevos modelos de alto riesgo.",
+          "fuente": "Transparency Coalition",
+          "url": "https://www.transparencycoalition.ai/news/four-states-sue-tech-companies-to-stop-real-and-imminent-threats-from-frontier-ai-models"
+        },
+        {
+          "titulo": "FTC y DOJ: las 'contrataciones inversas' en IA requieren revisión antimonopolio",
+          "resumen": "Los acuerdos que contratan al personal de una startup y licencian su tecnología deberán notificarse bajo la ley Hart-Scott-Rodino.",
+          "fuente": "FTC",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires"
+        },
+        {
+          "titulo": "Anthropic lanza Claude Conjectures con hasta 100 millones en becas",
+          "resumen": "Un catálogo abierto de posibles descubrimientos en biología propuestos con ayuda de Claude, acompañado de hasta 100 millones de dólares en financiamiento para investigarlos.",
+          "fuente": "Anthropic",
+          "url": "https://www.anthropic.com/conjectures"
+        }
       ]
     },
     {
       "titulo": "Negocios",
       "accent": "#1e3a8a",
       "items": [
-        {"titulo": "John Ternus asume como CEO de Apple y Tim Cook pasa a presidente ejecutivo", "resumen": "Tras 15 años al frente de Apple, Tim Cook cedió el 1 de septiembre el cargo de CEO a John Ternus, hasta ahora jefe de ingeniería de hardware, mientras Cook continúa como presidente ejecutivo enfocado en relaciones con gobiernos.", "fuente": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/9/1/john-ternus-succeeds-tim-cook-as-apple-ceo-after-15-years"},
-        {"titulo": "Oracle dispara sus ingresos en la nube gracias a la demanda de IA", "resumen": "Oracle reportó que las ventas de su negocio de infraestructura en la nube crecieron 121% hasta 7.400 millones de dólares y su cartera de pedidos pendientes (RPO) alcanzó 638.000 millones, impulsada por grandes contratos de IA.", "fuente": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-09-10/oracle-posts-cloud-sales-that-top-estimates-on-surging-ai-demand"},
-        {"titulo": "OpenAI lanza una herramienta de IA que apunta al trabajo de los banqueros junior", "resumen": "OpenAI presentó ChatGPT for Financial Services, desarrollado con Morgan Stanley y Evercore, para automatizar investigación, modelos financieros y presentaciones que tradicionalmente elaboran los analistas junior de Wall Street.", "fuente": "CNBC", "url": "https://www.cnbc.com/2026/09/10/openai-chatgpt-for-financial-services-targets-work-of-junior-bankers.html"},
-        {"titulo": "Ford invertirá 1.000 millones de dólares en su planta de camiones de Kentucky", "resumen": "Ford anunció una inversión de 1.000 millones de dólares para construir una nueva planta de pintura en su Kentucky Truck Plant de Louisville, como parte de su apuesta por modernizar la manufactura en Estados Unidos.", "fuente": "CNBC", "url": "https://www.cnbc.com/2026/09/10/ford-1-billion-investment-kentucky-plant.html"},
-        {"titulo": "La startup de chips de IA Positron recauda 875 millones de dólares", "resumen": "Positron AI, que diseña chips de inferencia centrados en memoria para competir con Nvidia, cerró una ronda de 875 millones de dólares que cuadruplicó su valoración a 5.000 millones en apenas siete meses.", "fuente": "Reuters (vía Investing.com)", "url": "https://www.investing.com/news/stock-market-news/ai-chip-startup-positrons-valuation-skyrockets-in-latest-funding-round-4896462"},
-        {"titulo": "La startup de Jeff Dean, Discovery Loop, busca una valoración de 50.000 millones", "resumen": "Discovery Loop, la nueva empresa de IA fundada por el exdirectivo de Google Jeff Dean, negocia una ronda de financiación que la valoraría en 50.000 millones de dólares, cinco veces más que semanas atrás.", "fuente": "Business Insider (vía Investing.com)", "url": "https://www.investing.com/news/company-news/ai-startup-discovery-loop-seeks-funding-at-50bn-valuation--business-insider-4898595"},
-        {"titulo": "Kroger reporta ganancias del segundo trimestre pese a un brote de ciclosporiasis", "resumen": "Kroger elevó sus ventas totales un 2% hasta 34.600 millones de dólares y su beneficio operativo un 12%, aunque las ventas comparables se vieron afectadas por un brote de ciclosporiasis que redujo el gasto en productos frescos.", "fuente": "Grocery Dive", "url": "https://www.grocerydive.com/news/kroger-earnings-second-quarter-2026-grocery-supermarkets/830070/"},
-        {"titulo": "Heidi O'Neill asume como nueva CEO de Lululemon", "resumen": "La exejecutiva de Nike Heidi O'Neill tomó el mando de Lululemon el 8 de septiembre y hereda una compañía con caída en ventas de sus icónicos leggings y una intensa competencia.", "fuente": "Fortune", "url": "https://fortune.com/2026/09/12/lululemon-new-ceo-heidi-oneill-leggings-sales-decline-nike-mess/"},
-        {"titulo": "Las ventas de viviendas usadas caen en agosto pese a la mayor oferta en una década", "resumen": "Las ventas de viviendas existentes en EE.UU. bajaron un 2% en agosto hasta 3,98 millones de unidades anualizadas, el ritmo más lento desde junio de 2025, mientras el inventario disponible superó 1,6 millones de casas por primera vez desde 2019.", "fuente": "CNBC", "url": "https://www.cnbc.com/2026/09/10/home-sales-august-supply.html"},
-        {"titulo": "EverBank y WaFd se fusionarán en un acuerdo de 3.900 millones de dólares", "resumen": "EverBank Financial Corp se combinará con WaFd, Inc. en una fusión inversa valorada en 3.900 millones de dólares que creará un banco regional con unos 75.000 millones en activos.", "fuente": "CNBC", "url": "https://www.cnbc.com/2026/09/08/everbank-to-combine-with-wafd-in-3point9-billion-reverse-merger-.html"}
+        {
+          "titulo": "Progressive comprará Fetch Pet Insurance por unos 1,200 millones",
+          "resumen": "La aseguradora adquiere a Warburg Pincus el agente que asegura unas 600,000 mascotas, en efectivo y sujeto a aprobaciones regulatorias.",
+          "fuente": "Insurance Journal",
+          "url": "https://www.insurancejournal.com/news/national/2026/12/18/896490.htm"
+        },
+        {
+          "titulo": "Renesas adquirirá la empresa de software PLM Aras por 2,250 millones",
+          "resumen": "El fabricante japonés de chips compra Aras a GI Partners en efectivo; el cierre se espera en el primer semestre de 2027.",
+          "fuente": "Design News",
+          "url": "https://www.designnews.com/design-engineering/renesas-to-acquire-plm-firm-aras-for-2-25-billion"
+        },
+        {
+          "titulo": "La UE multa a TikTok con un récord de 1,910 millones de euros por diseño adictivo",
+          "resumen": "La Comisión Europea exige desactivar funciones adictivas, introducir pausas de pantalla y limitar el uso nocturno de menores; TikTok apelará.",
+          "fuente": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/"
+        },
+        {
+          "titulo": "CarMax: la IA ya atiende todas las llamadas entrantes y su centro baja a 900 empleados",
+          "resumen": "Los agentes de voz construidos con Sierra cubren el 100% de las llamadas; el centro de atención pasó de más de 3,000 asociados en su pico a 900.",
+          "fuente": "AIM Media House",
+          "url": "https://aimmediahouse.com/retail/carmax-says-ai-handles-every-inbound-call-call-center-staff-is-down-to-900"
+        },
+        {
+          "titulo": "Databricks eleva su valoración a 236,000 millones de dólares",
+          "resumen": "La compañía de datos e IA aumentó su valoración en una cuarta parte en cuatro meses en su más reciente ronda.",
+          "fuente": "The Daily Guardian",
+          "url": "https://thedailyguardian.com/news/science-tech/databricks-valuation-rises-by-a-fourth-in-four-months-to-236-billion-784203/"
+        },
+        {
+          "titulo": "ClickHouse recauda 500 millones en una Serie E valorada en 25,000 millones",
+          "resumen": "La ronda, liderada por Goldman Sachs, busca unificar el stack de datos empresarial.",
+          "fuente": "MarketScreener",
+          "url": "https://uk.marketscreener.com/news/clickhouse-raises-500-million-series-e-led-by-goldman-sachs-to-unify-the-enterprise-data-stack-for-ce7850ded881f522"
+        },
+        {
+          "titulo": "Cloudflare firma un acuerdo de 8,600 millones con una empresa de IA",
+          "resumen": "El contrato a siete años con una compañía de IA no identificada es principalmente para capacidad de cómputo en CPU.",
+          "fuente": "NewsBreak",
+          "url": "https://www.newsbreak.com/news/5071970862817-cloudflare-announces-8-6-billion-agreement-with-leading-ai-company"
+        },
+        {
+          "titulo": "Crux levanta 100 millones para financiar energía para la expansión de la IA",
+          "resumen": "La Serie C financiará proyectos energéticos destinados a abastecer la creciente demanda de los centros de datos de IA.",
+          "fuente": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/"
+        },
+        {
+          "titulo": "All Purpose alcanza valoración de 1,000 millones a meses de su fundación",
+          "resumen": "La startup de orquestación de agentes de IA, fundada en agosto, ha recaudado 180 millones de dólares en tres rondas.",
+          "fuente": "Dealroom",
+          "url": "https://dealroom.co/news/182240-all-purpose-raises-180m-at-1b-valuation-to-orchestrate-ai-agents/"
+        },
+        {
+          "titulo": "TP-Link Systems se rebautiza como Arqorem ante la presión regulatoria en EE.UU.",
+          "resumen": "El cambio de nombre corporativo llega mientras sus nuevos routers esperan aprobación de la FCC y cinco estados la demandan por sus vínculos con China.",
+          "fuente": "The Next Web",
+          "url": "https://thenextweb.com/news/tp-link-systems-arqorem-name-change-fcc-routers"
+        }
       ]
     }
   ]
